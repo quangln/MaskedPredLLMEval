@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it."
+title: "BERT vs RoBERTa Masked-Word Evaluation"
+version: 0.1.0
+authors:
+  - family-names: YourFamilyName
+    given-names: YourGivenName
+date-released: 2025-11-05

@@ -1,0 +1,3 @@
+model,n,top1,topk,mrr
+bert-base-uncased,500,0.55,0.796,0.6427333333333332
+roberta-large,500,0.676,0.868,0.7554666666666665

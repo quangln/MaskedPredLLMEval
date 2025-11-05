@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+
+# Virtualenv / env
+.env
+.venv/
+venv/
+ENV/
+
+# PyCharm
+.idea/
+
+# Data
+data/processed/
+data/raw/*.zip
+
+# Notebook checkpoints
+.ipynb_checkpoints
+
+# macOS
+.DS_Store
+
+# Logs
+logs/
